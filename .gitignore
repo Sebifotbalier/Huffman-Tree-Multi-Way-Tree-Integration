@@ -1,0 +1,6 @@
+tema2
+*.o
+*.a
+tests/
+run_tests.sh
+
